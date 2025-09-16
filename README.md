@@ -1,4 +1,5 @@
 # AD ASTRA - AI Document Analysis & Speech-Enabled Teaching Assistant
+<img width="1624" height="1003" alt="Screenshot 2025-09-16 at 10 37 51 AM" src="https://github.com/user-attachments/assets/ae91f7e3-4854-4551-b586-bcf99f8fa04d" />
 
 AD ASTRA is an advanced AI assistant designed for educational purposes, featuring real-time voice conversation, document analysis, and interactive learning tools.
 
